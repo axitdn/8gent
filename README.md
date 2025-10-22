@@ -1,6 +1,6 @@
 <div align="center">
-  <a href="https://github.com/nanbingxyz/5ire">
-    <img src="https://5ire.app/logo.png" alt="Logo" width="120">
+  <a href="https://github.com/nanbingxyz/new-brand">
+    <img src="https://new-brand.app/logo.png" alt="Logo" width="120">
   </a>
   <br />
 
@@ -8,14 +8,14 @@
    <div>
     <a href="https://modelcontextprotocol.io/clients" target="_blank"><img src="https://badge.mcpx.dev/?type=client" /></a>
     <img src="https://badge.mcpx.dev/?type=client&features=tools,prompts" />
-    <a href="https://discord.gg/ADfBTGd5jd"><img src="https://dcbadge.limes.pink/api/server/ADfBTGd5jd?style=flat&theme=clean" alt="5ire discord server"/></a>
+    <a href="https://discord.gg/ADfBTGd5jd"><img src="https://dcbadge.limes.pink/api/server/ADfBTGd5jd?style=flat&theme=clean" alt="new-brand discord server"/></a>
     <img src="https://img.shields.io/badge/price-free-brightgreen.svg"/>
     <a href="https://linkedin.com/in/nanbing" target="_blank"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff" alt="follow on LinkedIn"></a>
     <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg"/>
-     <a href="https://github.com/nanbingxyz/5ire/graphs/commit-activity" target="_blank">
-        <img alt="Commits last month" src="https://img.shields.io/github/commit-activity/m/nanbingxyz/5ire?labelColor=%20%2332b583&color=%20%2312b76a"></a>
-     <a href="https://github.com/nanbingxyz/5ire/issues" target="_blank">
-        <img alt="Issues closed" src="https://img.shields.io/github/issues-search?query=repo%3Ananbingxyz%2F5ire%20is%3Aclosed&label=issues%20closed&labelColor=%20%237d89b0&color=%20%235d6b98"></a>
+     <a href="https://github.com/nanbingxyz/new-brand/graphs/commit-activity" target="_blank">
+        <img alt="Commits last month" src="https://img.shields.io/github/commit-activity/m/nanbingxyz/new-brand?labelColor=%20%2332b583&color=%20%2312b76a"></a>
+     <a href="https://github.com/nanbingxyz/new-brand/issues" target="_blank">
+        <img alt="Issues closed" src="https://img.shields.io/github/issues-search?query=repo%3Ananbingxyz%2Fnew-brand%20is%3Aclosed&label=issues%20closed&labelColor=%20%237d89b0&color=%20%235d6b98"></a>
      <a href="https://mseep.ai/app/92bbc79d-4b4d-4707-8d43-2d3d8ebb4fa8" target="_blank"><img src="https://mseep.ai/badge.svg" alt="Verified on MseeP"/></a>
   </div>
    <br />
@@ -37,7 +37,7 @@
     <br />
     <a href="https://x.com/intent/follow?screen_name=1ronben">Twitter</a>
     ·
-    <a href="https://github.com/nanbingxyz/5ire/releases/latest">Releases</a>
+    <a href="https://github.com/nanbingxyz/new-brand/releases/latest">Releases</a>
   </p>
   <div><a href="https://buymeacoffee.com/ironben"><img src="https://github.com/user-attachments/assets/2265e2d6-2a17-4a48-b779-52a925261135" style="width:200px"/></a></div>
    <br />
@@ -59,11 +59,11 @@ For detailed installation instructions, please see our [Installation Guide](INST
 
 ### 💪 Getting involved
 
-If you want to contribute code to 5ire or develop your own apps based on 5ire, start with the [Development Setup Guide](DEVELOPMENT.md).
+If you want to contribute code to this project or develop your own apps based on it, start with the [Development Setup Guide](DEVELOPMENT.md).
 
-Visit [Wiki](https://deepwiki.com/nanbingxyz/5ire) for more details.
+Visit [Wiki](https://deepwiki.com/nanbingxyz/new-brand) for more details.
 
-**🚀 To integrate 5ire’s one-click server installation into your website, see the** [One-Click Server Installation Integration Guide](https://github.com/nanbingxyz/5ire/wiki/One%E2%80%90Click-Server-Installation-Integration-Guide).
+**🚀 To integrate one-click server installation into your website, see the** [One-Click Server Installation Integration Guide](https://github.com/nanbingxyz/new-brand/wiki/One%E2%80%90Click-Server-Installation-Integration-Guide).
 
 <br/>
 
@@ -73,8 +73,8 @@ Visit [Wiki](https://deepwiki.com/nanbingxyz/5ire) for more details.
 
 - Faster responses to your questions and issues
 - Direct input on new features and improvements
-- A place to share ideas, tips, and feedback with other 5ire users
-- Opportunities to co-build and shape the future of 5ire together
+- A place to share ideas, tips, and feedback with other users
+- Opportunities to co-build and shape the future of the project together
 
 <br/>
 
@@ -94,34 +94,34 @@ https://github.com/user-attachments/assets/be66c30e-bb29-4dfe-9f25-8d396470ed60
 
 ## 💡 Local Knowledge Base
 
-We have integrated the bge-m3 as our local embedding model, which excels in multilingual vectorization. 5ire now supports parsing and vectorization of docx, xlsx, pptx, pdf, txt, and csv documents, enabling storage of these vectors to power robust Retrieval-Augmented Generation (RAG) capabilities locally.
+We have integrated the bge-m3 as our local embedding model, which excels in multilingual vectorization. This application now supports parsing and vectorization of docx, xlsx, pptx, pdf, txt, and csv documents, enabling storage of these vectors to power robust Retrieval-Augmented Generation (RAG) capabilities locally.
 
-![Local Knowledge Base Screenshot](https://5ire.app/knowledge.png)
+![Local Knowledge Base Screenshot](https://new-brand.app/knowledge.png)
 
 ## 📈 Usage Analytics
 
 By keeping track of your API usage and spending, you can gain a better understanding of how much you're spending on the API and make informed decisions to optimize your use of the service.
 
-![Usage Analytics Screenshot](https://5ire.app/analytics.png)
+![Usage Analytics Screenshot](https://new-brand.app/analytics.png)
 
 ## ✨ Prompts Library
 
 The prompt library provides an effective way to create and organize your own prompts. These prompts are highly versatile, thanks to their support for variables.
 
-![Prompts Library Screenshot](https://5ire.app/prompts.png)
+![Prompts Library Screenshot](https://new-brand.app/prompts.png)
 
 ## 🔖 Bookmarks
 
 You can bookmark each conversation, and even if the original messages are deleted, the saved bookmarked content remains unaffected.
-![Bookmarks Screenshot](https://5ire.app/bookmarks.png)
+![Bookmarks Screenshot](https://new-brand.app/bookmarks.png)
 
 ## 🔍 Quick Search
 
 You can perform keyword searches across all conversations, quickly pinpointing the information you need.
-![Search Screenshot](https://5ire.app/search.png)
+![Search Screenshot](https://new-brand.app/search.png)
 
 > [!TIP]
-> Since 5ire uses native dependencies, it needs to be packaged on the corresponding platform. If it is on Mac OS, you may also need to configure APPLE_TEAM_ID, APPLE_ID, and APPLE_ID_PASS for notarization to avoid security alerts.
+> Since this application uses native dependencies, it needs to be packaged on the corresponding platform. If it is on Mac OS, you may also need to configure APPLE_TEAM_ID, APPLE_ID, and APPLE_ID_PASS for notarization to avoid security alerts.
 
 <hr/>
 

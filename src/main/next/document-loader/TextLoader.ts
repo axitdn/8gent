@@ -19,10 +19,12 @@ export class TextLoader implements Loader {
   load = async (
     buffer: Uint8Array,
     mimeType: string,
+import appConfig from '../../../config/appConfig';
+
   ): Promise<ContentPart[]> => {
     if (mimeType.startsWith('text/html')) {
       try {
-        return await Parser.parse('https://5ire.app', {
+        return await Parser.parse(appConfig.author.url, {
           html: Buffer.from(buffer),
           contentType: 'markdown',
         }).then((result) => {

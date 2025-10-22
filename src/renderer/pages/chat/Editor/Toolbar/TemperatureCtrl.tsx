@@ -19,8 +19,9 @@ import { useTranslation } from 'react-i18next';
 import useChatStore from 'stores/useChatStore';
 import { IChat, IChatContext } from 'intellichat/types';
 import Mousetrap from 'mousetrap';
+import appConfig from '../../../../../config/appConfig';
 
-// const debug = Debug('5ire:pages:chat:Editor:Toolbar:TemperatureCtrl');
+// const debug = Debug(`${appConfig.name}:pages:chat:Editor:Toolbar:TemperatureCtrl`);
 
 const TemperatureIcon = bundleIcon(Temperature20Filled, Temperature20Regular);
 

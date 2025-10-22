@@ -28,8 +28,9 @@ import useNav from 'hooks/useNav';
 import { useEffect, useState } from 'react';
 import useToast from 'hooks/useToast';
 import useAuthStore from 'stores/useAuthStore';
+import appConfig from '../../../../config/appConfig';
 
-// const debug = Debug('5ire:components:layout:aside:WorkspaceMenu');
+// const debug = Debug(`${appConfig.name}:components:layout:aside:WorkspaceMenu`);
 
 const FireIcon = bundleIcon(Fire24Filled, Fire24Regular);
 

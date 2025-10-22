@@ -4,8 +4,9 @@ import { ICollection, ICollectionFile, IKnowledgeChunk } from 'types/knowledge';
 import { typeid } from 'typeid-js';
 import { date2unix } from 'utils/util';
 import { isUndefined, omitBy } from 'lodash';
+import appConfig from '../config/appConfig';
 
-const debug = Debug('5ire:stores:useKnowledgeStore');
+const debug = Debug(`${appConfig.name}:stores:useKnowledgeStore`);
 
 export interface IKnowledgeStore {
   collectionChangedAt: number | null;

@@ -1,10 +1,10 @@
 # Architecture
 
-Technical architecture documentation for 5ire, an Electron-based AI assistant with MCP integration and local knowledge base capabilities.
+Technical architecture documentation for this Electron-based AI assistant with MCP integration and local knowledge base capabilities.
 
 ## High-Level Architecture
 
-5ire is built on Electron's dual-process architecture, separating system-level operations from the user interface.
+This application is built on Electron's dual-process architecture, separating system-level operations from the user interface.
 
 ### Process Model
 

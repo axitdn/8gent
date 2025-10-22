@@ -8,8 +8,9 @@ import {
   Subscription,
   User,
 } from '@supabase/supabase-js';
+import appConfig from '../config/appConfig';
 
-const debug = Debug('5ire:stores:useAuthStore');
+const debug = Debug(`${appConfig.name}:stores:useAuthStore`);
 
 export interface IAuthStore {
   session: Session | null;

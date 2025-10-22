@@ -8,8 +8,9 @@ import { useEffect, useState, useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 import ConfirmDialog from 'renderer/components/ConfirmDialog';
 import Debug from 'debug';
+import appConfig from '../../../config/appConfig';
 
-const debug = Debug('5ire:pages:settings:EmbedSettings');
+const debug = Debug(`${appConfig.name}:pages:settings:EmbedSettings`);
 
 /**
  * Configuration array containing the required model files and their download URLs

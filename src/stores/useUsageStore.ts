@@ -4,8 +4,9 @@ import { IUsage, IUsageStatistics } from 'types/usage';
 import { date2unix } from 'utils/util';
 import { create } from 'zustand';
 import useProviderStore from './useProviderStore';
+import appConfig from '../config/appConfig';
 
-const debug = Debug('5ire:stores:useUsageStore');
+const debug = Debug(`${appConfig.name}:stores:useUsageStore`);
 
 export interface IUsageStore {
   create: (usage: Partial<IUsage>) => Promise<IUsage>;

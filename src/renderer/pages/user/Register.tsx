@@ -26,6 +26,7 @@ import StateButton from 'renderer/components/StateButton';
 import StateInput from 'renderer/components/StateInput';
 import MaskableStateInput from 'renderer/components/MaskableStateInput';
 import { captureException } from 'renderer/logging';
+import appConfig from '../../../config/appConfig';
 
 /**
  * Register component that provides a user registration form with validation.
@@ -304,7 +305,7 @@ export default function Register() {
               type="button"
               onClick={() =>
                 window.electron.openExternal(
-                  'https://5ire.app/terms-of-service',
+                  `${appConfig.author.url}/terms-of-service`,
                 )
               }
               className="underline"
@@ -315,7 +316,9 @@ export default function Register() {
             <button
               type="button"
               onClick={() =>
-                window.electron.openExternal('https://5ire.app/privacy-policy')
+                window.electron.openExternal(
+                  `${appConfig.author.url}/privacy-policy`,
+                )
               }
               className="underline"
             >

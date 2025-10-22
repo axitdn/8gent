@@ -14,8 +14,9 @@ import Debug from 'debug';
 
 import { IChat, IChatContext } from 'intellichat/types';
 import { Stream20Filled } from '@fluentui/react-icons';
+import appConfig from '../../../../../config/appConfig';
 
-const debug = Debug('5ire:pages:chat:Editor:Toolbar:StreamCtrl');
+const debug = Debug(`${appConfig.name}:pages:chat:Editor:Toolbar:StreamCtrl`);
 
 /**
  * Stream control component that provides a toggle for enabling/disabling streaming mode in chat conversations.

@@ -34,8 +34,9 @@ import {
 } from '../../../utils/util';
 import MessageToolbar from './MessageToolbar';
 import useMermaid from '../../../hooks/useMermaid';
+import appConfig from '../../../config/appConfig';
 
-const debug = Debug('5ire:pages:chat:Message');
+const debug = Debug(`${appConfig.name}:pages:chat:Message`);
 
 export default function Message({
   message,

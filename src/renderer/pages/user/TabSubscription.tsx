@@ -18,6 +18,7 @@ import {
 } from '@fluentui/react-components';
 import { fmtDateTime } from 'utils/util';
 import { captureException } from '../../logging';
+import appConfig from '../../../config/appConfig';
 
 /**
  * Subscription management component that displays subscription status, usage quota, and order history.
@@ -298,7 +299,9 @@ export default function TabSubscription() {
                 type="button"
                 className="underline p-0"
                 onClick={() =>
-                  window.electron.openExternal('https://5ire.app/redeem-code')
+                  window.electron.openExternal(
+                    `${appConfig.author.url}/redeem-code`,
+                  )
                 }
               >
                 {t('Subscription.HowToGetRedeemCode')}

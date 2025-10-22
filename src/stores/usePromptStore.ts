@@ -6,8 +6,9 @@ import { typeid } from 'typeid-js';
 import { date2unix, sortPrompts } from 'utils/util';
 import { isNotBlank } from 'utils/validators';
 import { create } from 'zustand';
+import appConfig from '../config/appConfig';
 
-const debug = Debug('5ire:stores:usePromptStore');
+const debug = Debug(`${appConfig.name}:stores:usePromptStore`);
 
 export interface IPromptStore {
   prompt: IPromptDef | null;

@@ -17,8 +17,9 @@ import MCPServerApprovalPolicyDialog from 'renderer/components/MCPServerApproval
 import useInspectorStore from 'stores/useInspectorStore';
 import useMCPStore from 'stores/useMCPStore';
 import { raiseError, stripHtmlTags } from 'utils/util';
+import appConfig from '../../config/appConfig';
 
-const debug = Debug('5ire:intellichat:NextChatService');
+const debug = Debug(`${appConfig.name}:intellichat:NextChatService`);
 
 export default abstract class NextCharService {
   protected updateBuffer: string = '';

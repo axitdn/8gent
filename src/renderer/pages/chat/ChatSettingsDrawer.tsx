@@ -22,8 +22,9 @@ import useChatStore from 'stores/useChatStore';
 import { useTranslation } from 'react-i18next';
 import { debounce } from 'lodash';
 import { isPersistedChat } from 'utils/util';
+import appConfig from '../../../config/appConfig';
 
-const debug = Debug('5ire:pages:chat:ChatSettingsDrawer');
+const debug = Debug(`${appConfig.name}:pages:chat:ChatSettingsDrawer`);
 
 export default function ChatSettingsDrawer({
   open,

@@ -1,8 +1,9 @@
 import Debug from 'debug';
 import { IMCPConfig, IMCPServer } from 'types/mcp';
 import { create } from 'zustand';
+import appConfig from '../config/appConfig';
 
-const debug = Debug('5ire:stores:useMCPStore');
+const debug = Debug(`${appConfig.name}:stores:useMCPStore`);
 
 export interface IMCPStore {
   isLoading: boolean;

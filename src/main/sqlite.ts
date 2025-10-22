@@ -4,8 +4,9 @@ import { app, ipcMain } from 'electron';
 import path from 'path';
 import * as logging from './logging';
 import { isOneDimensionalArray } from '../utils/util';
+import appConfig from '../config/appConfig';
 
-const dbPath = path.join(app.getPath('userData'), '5ire.db');
+const dbPath = path.join(app.getPath('userData'), `${appConfig.name}.db`);
 const database = new Database(dbPath);
 
 function createTableFolders() {

@@ -3,9 +3,15 @@ import {
   Menu,
   MenuItem,
   shell,
+import {
+  app,
+  Menu,
+  MenuItem,
+  shell,
   BrowserWindow,
   MenuItemConstructorOptions,
 } from 'electron';
+import appConfig from '../config/appConfig';
 
 /**
  * Extended menu item constructor options for Darwin (macOS) platform
@@ -118,17 +124,17 @@ export default class MenuBuilder {
    */
   buildDarwinTemplate(): MenuItemConstructorOptions[] {
     const subMenuAbout: DarwinMenuItemConstructorOptions = {
-      label: '5ire',
+      label: appConfig.name,
       submenu: [
         {
-          label: 'About 5ire',
+          label: `About ${appConfig.name}`,
           selector: 'orderFrontStandardAboutPanel:',
         },
         { type: 'separator' },
         { label: 'Services', submenu: [] },
         { type: 'separator' },
         {
-          label: 'Hide 5ire',
+          label: `Hide ${appConfig.name}`,
           accelerator: 'Command+H',
           selector: 'hide:',
         },
@@ -221,7 +227,7 @@ export default class MenuBuilder {
         {
           label: 'Learn More',
           click() {
-            shell.openExternal('https://5ire.app');
+            shell.openExternal(appConfig.author.url);
           },
         },
         {

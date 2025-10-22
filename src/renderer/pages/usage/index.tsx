@@ -11,8 +11,9 @@ import { IUsageStatistics } from 'types/usage';
 import { date2unix } from 'utils/util';
 import Grid from './Grid';
 import { ProviderType } from '../../../providers/types';
+import appConfig from '../../../config/appConfig';
 
-// const debug = Debug('5ire:pages:usage');
+// const debug = Debug(`${appConfig.name}:pages:usage`);
 
 const onFormatDate = (date?: Date): string => {
   return !date

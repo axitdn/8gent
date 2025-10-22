@@ -19,9 +19,10 @@ import { debounce } from 'lodash';
 import { useTranslation } from 'react-i18next';
 import { IChatMessage } from '../../intellichat/types';
 import DOMPurify from 'dompurify';
+import appConfig from '../../config/appConfig';
 
 // eslint-disable-next-line @typescript-eslint/no-unused-vars
-const debug = Debug('5ire:components:SearchDialog');
+const debug = Debug(`${appConfig.name}:components:SearchDialog`);
 
 interface ISearchResultItem {
   key: string;

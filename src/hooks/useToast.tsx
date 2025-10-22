@@ -13,11 +13,13 @@ import {
   bundleIcon,
 } from '@fluentui/react-icons';
 
+import appConfig from '../config/appConfig';
+
 const DismissIcon = bundleIcon(Dismiss16Filled, Dismiss16Regular);
 
 export default function useToast() {
   const { dispatchToast, dismissToast } = useToastController('toaster');
-  const toastId = useId('5ire');
+  const toastId = useId(appConfig.name);
   const $notify = ({
     title,
     message,

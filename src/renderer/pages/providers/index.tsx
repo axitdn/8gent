@@ -30,8 +30,9 @@ import ModelList from './ModelList';
 import ProviderForm from './ProviderForm';
 import ProviderList from './ProviderList';
 import { captureException } from '../../logging';
+import appConfig from '../../../config/appConfig';
 
-const debug = Debug('5ire:pages:providers:index');
+const debug = Debug(`${appConfig.name}:pages:providers:index`);
 
 const DEFAULT_HEIGHT = 400;
 const HEADER_HEIGHT = 90;

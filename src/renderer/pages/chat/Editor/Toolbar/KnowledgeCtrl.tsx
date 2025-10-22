@@ -27,8 +27,9 @@ import {
 import { ICollection } from 'types/knowledge';
 import useKnowledgeStore from 'stores/useKnowledgeStore';
 import useChatKnowledgeStore from 'stores/useChatKnowledgeStore';
+import appConfig from '../../../../../config/appConfig';
 
-const debug = Debug('5ire:pages:chat:Editor:Toolbar:KnowledgeCtrl');
+const debug = Debug(`${appConfig.name}:pages:chat:Editor:Toolbar:KnowledgeCtrl`);
 
 const KnowledgeIcon = bundleIcon(Library20Filled, Library20Regular);
 

@@ -1,6 +1,6 @@
-# 5ire Development Setup Guide
+# Development Setup Guide
 
-This guide will help you set up the development environment for the 5ire project and run it locally.
+This guide will help you set up the development environment for the project and run it locally.
 
 ## Prerequisites
 

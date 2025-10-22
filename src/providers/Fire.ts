@@ -258,10 +258,12 @@ const chatModels = [
       },
     },
   },
+import appConfig from '../config/appConfig';
+
 ];
 
 export default {
-  name: '5ire',
+  name: appConfig.name,
   apiBase: 'https://openai.5ireai.com',
   currency: 'USD',
   isPremium: true,

@@ -5,8 +5,9 @@ import { IBookmark } from 'types/bookmark';
 import { date2unix } from 'utils/util';
 import { isBlank, isNotBlank } from 'utils/validators';
 import { create } from 'zustand';
+import appConfig from '../config/appConfig';
 
-const debug = Debug('5ire:stores:useBookmarkStore');
+const debug = Debug(`${appConfig.name}:stores:useBookmarkStore`);
 
 export interface IBookmarkStore {
   activeBookmarkId: null | string;

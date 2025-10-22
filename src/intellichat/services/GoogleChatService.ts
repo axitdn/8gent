@@ -29,8 +29,9 @@ import { ContentBlock as MCPContentBlock } from '@modelcontextprotocol/sdk/types
 import { ITool } from 'intellichat/readers/IChatReader';
 import NextChatService from './NextChatService';
 import INextChatService from './INextCharService';
+import appConfig from '../../config/appConfig';
 
-const debug = Debug('5ire:intellichat:GoogleChatService');
+const debug = Debug(`${appConfig.name}:intellichat:GoogleChatService`);
 
 export default class GoogleChatService
   extends NextChatService

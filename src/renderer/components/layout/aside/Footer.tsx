@@ -16,6 +16,7 @@ import { useCallback, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import useAppearanceStore from 'stores/useAppearanceStore';
 import usePlatform from 'hooks/usePlatform';
+import appConfig from '../../../../config/appConfig';
 
 export default function Footer({ collapsed }: { collapsed: boolean }) {
   const toggleSidebarCollapsed = useAppearanceStore(
@@ -29,17 +30,17 @@ export default function Footer({ collapsed }: { collapsed: boolean }) {
   }, []);
 
   const goHome = useCallback(() => {
-    window.electron.openExternal('https://5ire.app');
+    window.electron.openExternal(appConfig.author.url);
     window.electron.ingestEvent([{ app: 'go-homepage' }]);
   }, []);
 
   const goDocs = useCallback(() => {
-    window.electron.openExternal('https://5ire.app/docs');
+    window.electron.openExternal(`${appConfig.author.url}/docs`);
     window.electron.ingestEvent([{ app: 'go-docs' }]);
   }, []);
 
   const goGitHub = useCallback(() => {
-    window.electron.openExternal('https://github.com/nanbingxyz/5ire');
+    window.electron.openExternal(appConfig.repository);
     window.electron.ingestEvent([{ app: 'go-github' }]);
   }, []);
 

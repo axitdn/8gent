@@ -1,3 +1,5 @@
+import appConfig from '../config/appConfig';
+
 export type ProviderType =
   | 'OpenAI'
   | 'Google'

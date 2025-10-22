@@ -29,8 +29,9 @@ import {
 } from 'intellichat/types';
 import { isValidTemperature } from 'intellichat/validators';
 import { captureException } from '../renderer/logging';
+import appConfig from '../config/appConfig';
 
-const debug = Debug('5ire:stores:useChatStore');
+const debug = Debug(`${appConfig.name}:stores:useChatStore`);
 
 const defaultTempStage = {
   provider: '',

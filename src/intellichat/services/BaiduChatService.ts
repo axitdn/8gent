@@ -4,8 +4,9 @@ import Baidu from '../../providers/Baidu';
 import { IChatContext, IChatRequestMessage } from '../types';
 import INextChatService from './INextCharService';
 import OpenAIChatService from './OpenAIChatService';
+import appConfig from '../../config/appConfig';
 
-const debug = Debug('5ire:intellichat:BaiduChatService');
+const debug = Debug(`${appConfig.name}:intellichat:BaiduChatService`);
 
 /**
  * Chat service implementation for Baidu API that extends OpenAI chat service functionality.

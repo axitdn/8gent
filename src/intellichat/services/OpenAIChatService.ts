@@ -21,8 +21,9 @@ import { ContentBlock as MCPContentBlock } from '@modelcontextprotocol/sdk/types
 import NextChatService from './NextChatService';
 import INextChatService from './INextCharService';
 import OpenAI from '../../providers/OpenAI';
+import appConfig from '../../config/appConfig';
 
-const debug = Debug('5ire:intellichat:OpenAIChatService');
+const debug = Debug(`${appConfig.name}:intellichat:OpenAIChatService`);
 
 export default class OpenAIChatService
   extends NextChatService

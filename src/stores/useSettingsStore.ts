@@ -4,8 +4,9 @@ import { LanguageType, ISettings } from '../types/settings.d';
 /* eslint-disable no-console */
 
 import { FontSize, ThemeType } from '../types/appearance';
+import appConfig from '../config/appConfig';
 
-// const debug = Debug('5ire:stores:useSettingsStore');
+// const debug = Debug(`${appConfig.name}:stores:useSettingsStore`);
 
 const defaultTheme = 'system';
 const defaultLanguage = 'system';

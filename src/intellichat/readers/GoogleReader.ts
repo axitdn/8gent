@@ -3,8 +3,9 @@ import { IChatResponseMessage } from 'intellichat/types';
 import { extractFirstLevelBrackets } from 'utils/util';
 import BaseReader from './BaseReader';
 import { IReadResult, ITool } from './IChatReader';
+import appConfig from '../../config/appConfig';
 
-const debug = Debug('5ire:intellichat:GoogleReader');
+const debug = Debug(`${appConfig.name}:intellichat:GoogleReader`);
 
 export default class GoogleReader extends BaseReader {
   protected parseReply(chunk: string): IChatResponseMessage {

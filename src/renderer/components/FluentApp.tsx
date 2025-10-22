@@ -34,8 +34,9 @@ import PromptForm from '../pages/prompt/Form';
 import AppLoader from '../apps/Loader';
 import ToolSetup from './ToolSetup';
 import WindowsTitleBar from './layout/WindowsTitleBar';
+import appConfig from '../../config/appConfig';
 
-const debug = Debug('5ire:components:FluentApp');
+const debug = Debug(`${appConfig.name}:components:FluentApp`);
 
 const fire: BrandVariants = {
   10: '#030303',

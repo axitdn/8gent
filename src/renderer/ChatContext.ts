@@ -7,8 +7,9 @@ import { isValidMaxTokens, isValidTemperature } from 'intellichat/validators';
 import { IChat, IChatContext, IChatMessage, IPrompt } from 'intellichat/types';
 import { IChatModelConfig, IChatProviderConfig } from 'providers/types';
 import useProviderStore from 'stores/useProviderStore';
+import appConfig from '../config/appConfig';
 
-const debug = Debug('5ire:renderer:ChatContext');
+const debug = Debug(`${appConfig.name}:renderer:ChatContext`);
 
 /**
  * Creates a chat context object that provides access to chat-related data and configurations.

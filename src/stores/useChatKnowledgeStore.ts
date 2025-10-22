@@ -4,8 +4,9 @@ import { ICollection } from 'types/knowledge';
 import { isUndefined, union } from 'lodash';
 import { TEMP_CHAT_ID } from 'consts';
 import { typeid } from 'typeid-js';
+import appConfig from '../config/appConfig';
 
-const debug = Debug('5ire:stores:useChatKnowledgeStore');
+const debug = Debug(`${appConfig.name}:stores:useChatKnowledgeStore`);
 
 export interface IChatKnowledgeStore {
   changes: { [key: string]: boolean };

@@ -56,8 +56,9 @@ import './Chat.scss';
 import 'split-pane-react/esm/themes/default.css';
 import '../../../assets/css/katex.min.css';
 import '../../../assets/css/texmath.min.css';
+import appConfig from '../../../config/appConfig';
 
-const debug = Debug('5ire:pages:chat');
+const debug = Debug(`${appConfig.name}:pages:chat`);
 
 const MemoizedMessages = React.memo(Messages);
 

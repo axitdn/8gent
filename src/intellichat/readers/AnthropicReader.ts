@@ -2,8 +2,9 @@ import Debug from 'debug';
 import { IChatResponseMessage } from 'intellichat/types';
 import BaseReader from './BaseReader';
 import { ITool } from './IChatReader';
+import appConfig from '../../config/appConfig';
 
-const debug = Debug('5ire:intellichat:AnthropicReader');
+const debug = Debug(`${appConfig.name}:intellichat:AnthropicReader`);
 
 /**
  * Reader implementation for processing Anthropic API streaming responses.

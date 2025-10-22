@@ -22,8 +22,9 @@ import { useTranslation } from 'react-i18next';
 import useChatStore from 'stores/useChatStore';
 import { str2int } from 'utils/util';
 import { DEFAULT_MAX_TOKENS, MAX_TOKENS } from 'consts';
+import appConfig from '../../../../../config/appConfig';
 
-// const debug = Debug('5ire:pages:chat:Editor:Toolbar:MaxTokensCtrl');
+// const debug = Debug(`${appConfig.name}:pages:chat:Editor:Toolbar:MaxTokensCtrl`);
 
 const NumberSymbolSquareIcon = bundleIcon(
   NumberSymbolSquare20Filled,

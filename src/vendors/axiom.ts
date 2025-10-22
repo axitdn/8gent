@@ -1,6 +1,8 @@
 // @ts-ignore
+// @ts-ignore
 import { Axiom } from '@axiomhq/js';
 import { captureException } from '../main/logging';
+import appConfig from '../config/appConfig';
 
 let axiom: any = null;
 
@@ -35,7 +37,7 @@ export default {
   ingest(data: { [key: string]: any }[]) {
     try {
       const axiom = getAxiom();
-      axiom && axiom.ingest('5ire', data);
+      axiom && axiom.ingest(appConfig.name, data);
     } catch (err: any) {
       captureException(err);
     }

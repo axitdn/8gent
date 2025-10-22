@@ -16,8 +16,9 @@ import DeepSeekChatService from './DeepSeekChatService';
 import ZhipuChatService from './ZhipuChatService';
 import INextChatService from './INextCharService';
 import PerplexityChatService from './PerplexityChatService';
+import appConfig from '../../config/appConfig';
 
-const debug = Debug('5ire:intellichat:ChatService');
+const debug = Debug(`${appConfig.name}:intellichat:ChatService`);
 
 export default function createService(chatCtx: IChatContext): INextChatService {
   const provider = chatCtx.getProvider();
@@ -39,7 +40,7 @@ export default function createService(chatCtx: IChatContext): INextChatService {
       return new MoonshotChatService(provider.name, chatCtx);
     case 'Ollama':
       return new OllamaChatService(provider.name, chatCtx);
-    case '5ire':
+    case appConfig.name:
       return new FireChatService(provider.name, chatCtx);
     case 'Doubao':
       return new DoubaoChatService(provider.name, chatCtx);

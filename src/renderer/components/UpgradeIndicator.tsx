@@ -12,6 +12,7 @@ import {
 } from '@fluentui/react-components';
 import { CheckmarkCircle16Regular } from '@fluentui/react-icons';
 import Spinner from './Spinner';
+import appConfig from '../../config/appConfig';
 
 export default function UpgradeIndicator() {
   const [completed, setCompleted] = useState<boolean>(false);
@@ -79,7 +80,9 @@ export default function UpgradeIndicator() {
               </DialogTrigger>
               <Button
                 appearance="primary"
-                onClick={() => window.electron.openExternal('https://5ire.app')}
+                onClick={() =>
+                  window.electron.openExternal(appConfig.author.url)
+                }
               >
                 {t('Common.Action.GoWebsite')}
               </Button>

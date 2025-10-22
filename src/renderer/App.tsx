@@ -12,12 +12,13 @@ import * as logging from './logging';
 import './App.scss';
 import './fluentui.scss';
 import { ContextMenuProvider } from './components/ContextMenuProvider';
+import appConfig from '../config/appConfig';
 
 if (window.envVars.NODE_ENV === 'development') {
-  Debug.enable('5ire:*');
+  Debug.enable(`${appConfig.name}:*`);
 }
 
-const debug = Debug('5ire:App');
+const debug = Debug(`${appConfig.name}:App`);
 
 logging.init();
 

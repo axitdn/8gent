@@ -2,8 +2,9 @@ import Debug from 'debug';
 import { IChatResponseMessage } from 'intellichat/types';
 import BaseReader from './BaseReader';
 import IChatReader, { ITool } from './IChatReader';
+import appConfig from '../../config/appConfig';
 
-const debug = Debug('5ire:intellichat:OpenAIReader');
+const debug = Debug(`${appConfig.name}:intellichat:OpenAIReader`);
 
 export default class OpenAIReader extends BaseReader implements IChatReader {
   protected parseReply(chunk: string): IChatResponseMessage {
