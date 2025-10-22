@@ -61,6 +61,6 @@ describe('VectorDB', () => {
 });
 
 afterAll(async () => {
-  await Knowledge.remove({ collectionId: 1 });
+  await Knowledge.remove({ collectionId: '1' });
   await Knowledge.close();
 });
